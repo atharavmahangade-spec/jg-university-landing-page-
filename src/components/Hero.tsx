@@ -72,7 +72,7 @@ export default function Hero() {
             </div>
 
             <h1
-              className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-800 leading-[0.95] tracking-tight mb-6"
+             className="text-4xl sm:text-6xl lg:text-7xl xl:text-8xl font-800 leading-[0.95] tracking-tight mb-6"
               style={{ fontFamily: "Syne, sans-serif", fontWeight: 800 }}
             >
               <span className="block text-white">Shape Your</span>
